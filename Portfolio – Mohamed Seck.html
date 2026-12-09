@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Mohamed Seck – Portfolio</title>
+<meta name="claude:search" content="Portfolio illustré d’un étudiant en Bachelor Sciences Numériques à Villejuif, développeur web et administrateur systèmes junior, disponible pour un stage dès juin 2027. Illustrations animées, radar de compétences, frise du parcours et schémas de projets : SKPharma, SK’Luxury, serveurs MédiSud, comptes Microsoft 365.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f1f2ee;--ink:#141a33;--mute:#59607a;--card:#fff;--line:#d6d9d0;--acc:#C9A45C;--teal:#17a589;--navy:#1C2541;--gold:#C9A45C;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1226;--ink:#eef0e8;--mute:#9aa2bd;--card:#161d38;--line:#27305a;--teal:#3ecfae}}
+:root[data-theme="dark"]{--bg:#0d1226;--ink:#eef0e8;--mute:#9aa2bd;--card:#161d38;--line:#27305a;--teal:#3ecfae}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.1;margin:0}
+a{color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center;padding:16px 24px;border-bottom:4px solid var(--acc);background:var(--bg);position:sticky;top:0;z-index:5}
+nav .logo{font-family:Georgia,serif;font-size:1.25rem;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
+nav .logo b{width:34px;height:34px;border-radius:50%;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-size:.95rem;font-weight:400}
+nav a.l{text-decoration:none;padding:4px 0;border-bottom:3px solid transparent;font-size:.97rem}
+nav a.l[aria-current="page"]{border-color:var(--acc)}
+main{max-width:1000px;margin:0 auto;padding:48px 24px 40px}
+.view{display:none}.view.on{display:block}
+@media (prefers-reduced-motion:no-preference){.view.on{animation:in .4s ease-out}}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;padding:4px 16px 4px 12px;border-radius:99px;font-size:.9rem;margin-bottom:22px}
+.badge i{width:9px;height:9px;border-radius:50%;background:#3ecfae}
+h1{font-size:clamp(3rem,10vw,5.8rem);letter-spacing:-.02em}
+h2{font-size:clamp(2.2rem,6vw,3.4rem);margin-bottom:26px}
+.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center}
+.lead{max-width:34em;font-size:1.18rem;margin:22px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 24px;border:2px solid var(--ink);text-decoration:none;border-radius:3px}
+.btn.fill{background:var(--ink);color:var(--bg)}
+.art{width:100%;height:auto;display:block}
+.art .s{stroke:var(--ink);stroke-width:2;fill:var(--card);stroke-linejoin:round;stroke-linecap:round}
+.art .n{fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.art text{font:600 11px system-ui,sans-serif;fill:var(--ink)}
+.flow{fill:none;stroke:var(--acc);stroke-width:3;stroke-dasharray:6 8;stroke-linecap:round}
+@media (prefers-reduced-motion:no-preference){.flow{animation:dash 1.2s linear infinite}.float{animation:fl 4s ease-in-out infinite}.ecg{stroke-dasharray:260;animation:ecg 3s linear infinite}}
+@keyframes dash{to{stroke-dashoffset:-28}}@keyframes fl{50%{transform:translateY(-6px)}}@keyframes ecg{from{stroke-dashoffset:260}to{stroke-dashoffset:0}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:48px}
+.tile{padding:16px 14px 34px;border-radius:4px;text-decoration:none;font-family:Georgia,serif;font-size:1.2rem;color:#16192a;border-top:10px solid rgba(0,0,0,.18)}
+.card{background:var(--card);border:1px solid var(--line);border-left:8px solid var(--acc);padding:24px 26px;margin-bottom:20px;border-radius:3px}
+.card h3{font-size:1.5rem;margin-bottom:6px}.card .m{color:var(--mute);font-size:.95rem;margin:0 0 12px}.card p{margin:0 0 12px;max-width:62ch}
+.proj{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:26px;align-items:center}
+.proj .pic{background:var(--bg);border:1px solid var(--line);border-radius:3px;padding:8px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+.tags li{background:var(--bg);border:1px solid var(--line);padding:2px 11px;border-radius:99px;font-size:.88rem}
+.two{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:32px;align-items:center}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.cols ul{margin:0;padding-left:1.1em}
+.tl{position:relative;padding-left:34px;margin-top:8px}
+.tl:before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:4px;background:linear-gradient(var(--acc),var(--teal));border-radius:4px}
+.tl div{position:relative;margin-bottom:26px}
+.tl div:before{content:"";position:absolute;left:-34px;top:5px;width:22px;height:22px;border-radius:50%;background:var(--card);border:5px solid var(--acc)}
+.tl div.next:before{border-color:var(--teal);box-shadow:0 0 0 6px color-mix(in srgb,var(--teal) 25%,transparent)}
+.tl b{display:block;font-size:1.1rem}.tl small{color:var(--mute)}
+footer{max-width:1000px;margin:0 auto;padding:26px 24px 60px;border-top:1px solid var(--line);color:var(--mute);font-size:.95rem}
+@media(max-width:760px){.hero,.proj,.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav aria-label="Navigation principale">
+<a class="logo" href="#accueil"><b>MS</b>Mohamed Seck</a>
+<a class="l" href="#apropos">À propos</a><a class="l" href="#competences">Compétences</a><a class="l" href="#parcours">Parcours</a><a class="l" href="#projets">Projets</a><a class="l" href="#cv">CV</a><a class="l" href="#contact">Contact</a>
+</nav>
+<main>
+
+<section class="view" id="v-accueil">
+<div class="hero">
+<div>
+<span class="badge"><i></i>Disponible pour un stage dès juin 2027</span>
+<h1>Mohamed<br>Seck</h1>
+<p class="lead">Je construis des applications web et je sécurise les serveurs qui les font tourner. Étudiant en sciences numériques à Villejuif.</p>
+<div class="btns"><a class="btn fill" href="#projets">Voir mes projets</a><a class="btn" href="#contact">Me contacter</a></div>
+</div>
+<svg class="art" viewBox="0 0 520 380" role="img" aria-label="Un ordinateur portable relié par un flux de données à un nuage portant une croix de pharmacie, puis à un serveur">
+<g class="float"><path class="s" d="M268 110c-30 0-44-26-24-42 4-26 40-34 56-14 24-8 48 8 44 30 22 6 22 26-4 26z"/><rect x="291" y="62" width="14" height="42" rx="3" fill="#17a589"/><rect x="277" y="76" width="42" height="14" rx="3" fill="#17a589"/></g>
+<path class="flow" d="M170 200 C200 150 220 130 250 120"/><path class="flow" d="M340 120 C390 140 400 170 410 200"/>
+<rect class="s" x="30" y="190" width="190" height="130" rx="10"/><rect x="42" y="202" width="166" height="106" rx="4" fill="#1C2541"/>
+<g stroke-width="5" stroke-linecap="round"><path d="M54 220h46" stroke="#C9A45C"/><path d="M110 220h60" stroke="#3ecfae"/><path d="M66 238h70" stroke="#9ec2e6"/><path d="M146 238h30" stroke="#C9A45C"/><path d="M66 256h40" stroke="#3ecfae"/><path d="M116 256h66" stroke="#9ec2e6"/><path d="M54 274h54" stroke="#C9A45C"/><path d="M118 274h34" stroke="#3ecfae"/></g>
+<path class="s" d="M12 326h226l-12 18H24z"/>
+<rect class="s" x="380" y="196" width="120" height="150" rx="8"/>
+<g class="n"><path d="M392 226h96M392 262h96M392 298h96"/></g>
+<g fill="#3ecfae"><circle cx="404" cy="212" r="5"/><circle cx="404" cy="248" r="5"/><circle cx="404" cy="284" r="5"/><circle cx="404" cy="320" r="5" fill="#C9A45C"/></g>
+<g><rect class="s" x="230" y="248" width="56" height="26" rx="13"/><text x="258" y="265" text-anchor="middle">SQL</text><rect class="s" x="296" y="288" width="56" height="26" rx="13"/><text x="324" y="305" text-anchor="middle">API</text><rect class="s" x="240" y="300" width="46" height="26" rx="13"/><text x="263" y="317" text-anchor="middle">SSH</text></g>
+</svg>
+</div>
+<div class="tiles">
+<a class="tile" style="background:#e8b4a0" href="#apropos">À propos</a>
+<a class="tile" style="background:#a8cfa0" href="#competences">Compétences</a>
+<a class="tile" style="background:#9ec2e6" href="#parcours">Parcours</a>
+<a class="tile" style="background:#e6d28a" href="#projets">Projets</a>
+<a class="tile" style="background:#e6a9a9" href="#cv">CV</a>
+<a class="tile" style="background:#c6b0dc" href="#contact">Contact</a>
+</div>
+</section>
+
+<section class="view" id="v-apropos">
+<h2>À propos</h2>
+<p class="lead">Étudiant en deuxième année de Bachelor Sciences Numériques à l’école ccclx, à Villejuif, je recherche un stage en informatique à partir du 1er juin 2027.</p>
+<div class="card"><h3>Parcours et compétences</h3><p>Ma formation couvre la data, le cloud, l’IA, la cybersécurité et les réseaux. J’ai conçu et déployé en production SKPharma, une application web métier de gestion de pharmacie, lors d’un stage de deux mois, de l’analyse du besoin jusqu’à la mise en ligne.</p><p>J’administre aussi des serveurs Linux en environnement virtualisé et je développe en équipe un outil d’automatisation de comptes Microsoft 365.</p><h3 style="margin-top:20px">Ce que j’apporte</h3><p>De la rigueur, de l’autonomie et le sens du travail en équipe, acquis au Prytanée militaire et au sein d’un club de football. Je suis curieux, j’apprends vite et je souhaite contribuer à une équipe technique, que ce soit en développement, en systèmes et réseaux, en cloud ou en cybersécurité.</p></div>
+</section>
+
+<section class="view" id="v-competences">
+<h2>Compétences</h2>
+<div class="two">
+<div><svg id="radar" class="art" viewBox="0 0 340 320" role="img" aria-label="Radar d’auto-évaluation : développement web, cloud, IA, systèmes, réseaux, cybersécurité"></svg><p style="color:var(--mute);font-size:.9rem;margin:4px 0 0;text-align:center">Auto-évaluation de mon niveau actuel</p></div>
+<div class="cols">
+<div class="card"><h3>Développement web</h3><ul><li>JavaScript, HTML, CSS</li><li>API, authentification</li><li>Supabase, Vercel</li></ul></div>
+<div class="card"><h3>Systèmes et réseaux</h3><ul><li>Ubuntu Server, SSH</li><li>Samba, nginx, VMware</li></ul></div>
+<div class="card"><h3>Automatisation</h3><ul><li>PowerShell, Graph</li><li>Microsoft 365, Git</li></ul></div>
+<div class="card"><h3>IA et données</h3><ul><li>API d’IA</li><li>SQL, Power BI, Excel</li></ul></div>
+</div></div>
+</section>
+
+<section class="view" id="v-parcours">
+<h2>Parcours</h2>
+<div class="tl">
+<div><b>Baccalauréat Scientifique</b><small>2025, Lycée Prytanée Militaire</small></div>
+<div><b>Bachelor Sciences Numériques</b><small>Depuis 2026, CCCLX (aivancity), Villejuif</small></div>
+<div><b>Stage en pharmacie, développeur web</b><small>Juin à juillet 2026 : SKPharma en production</small></div>
+<div><b>TP MédiSud</b><small>2026 : deux serveurs Linux, de l’installation à la sécurisation</small></div>
+<div><b>Clinique de l’IT</b><small>2026 à 2027 : automatisation des comptes Microsoft 365, en équipe de 4</small></div>
+<div class="next"><b>Mon prochain stage</b><small>À partir du 1er juin 2027, en informatique</small></div>
+</div>
+</section>
+
+<section class="view" id="v-projets">
+<h2>Projets</h2>
+<article class="card proj"><div class="pic"><svg class="art" viewBox="0 0 300 170" role="img" aria-label="Fenêtre d’application avec croix de pharmacie et électrocardiogramme"><rect class="s" x="10" y="10" width="280" height="150" rx="8"/><path class="n" d="M10 36h280"/><g fill="#C9A45C"><circle cx="24" cy="23" r="4"/><circle cx="38" cy="23" r="4"/></g><rect x="28" y="52" width="34" height="34" rx="8" fill="#17a589"/><path d="M45 58v22M34 69h22" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M74 62h120M74 76h80" stroke="var(--line)" stroke-width="6" stroke-linecap="round"/><path class="n ecg" style="stroke:#17a589;stroke-width:3" d="M24 128h50l10-26 14 48 12-36 8 14h40l12-20 12 32 10-26h58"/><rect x="210" y="52" width="66" height="34" rx="6" fill="#C9A45C"/><path d="M220 69h46" stroke="#1C2541" stroke-width="4" stroke-linecap="round"/></svg></div>
+<div><h3>SKPharma</h3><p class="m">Application web, projet personnel et stage</p><p>Logiciel de gestion de pharmacie à approche clinique : analyse d’ordonnances par IA croisée avec allergies et pathologies, posologies, entretiens pharmaceutiques avec scores cliniques, conseils voyage sur carte et 12 sources officielles françaises.</p><ul class="tags"><li>JavaScript</li><li>Supabase</li><li>Vercel</li><li>API IA</li><li>Leaflet</li></ul></div></article>
+
+<article class="card proj"><div class="pic"><svg class="art" viewBox="0 0 300 170" role="img" aria-label="Flacon de parfum et rouleau de tissu dorés"><rect x="0" y="0" width="300" height="170" rx="6" fill="#141a33"/><rect x="100" y="28" width="46" height="18" rx="4" fill="#C9A45C"/><rect x="116" y="46" width="14" height="14" fill="#C9A45C"/><rect x="82" y="60" width="82" height="90" rx="16" fill="none" stroke="#C9A45C" stroke-width="3"/><path d="M123 82l16 20-16 24-16-24z" fill="#C9A45C"/><ellipse cx="226" cy="118" rx="28" ry="30" fill="none" stroke="#C9A45C" stroke-width="3"/><ellipse cx="226" cy="118" rx="14" ry="15" fill="#C9A45C"/><path d="M226 88h60v60h-60M226 100h60M226 112h60M226 124h60M226 136h60" fill="none" stroke="#C9A45C" stroke-width="2"/><path d="M30 40l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#C9A45C"/></svg></div>
+<div><h3>SK’Luxury</h3><p class="m">Boutique en ligne, projet personnel</p><p>Vitrine e-commerce de luxe pour tissus et cosmétiques, à l’esthétique parisienne, avec base de produits, panneau d’administration et panier.</p><ul class="tags"><li>HTML / CSS</li><li>JavaScript</li><li>E-commerce</li></ul></div></article>
+
+<article class="card proj"><div class="pic"><svg class="art" viewBox="0 0 300 170" role="img" aria-label="Schéma réseau : serveur interne srv-lan, pare-feu, serveur exposé srv-dmz"><path class="flow" d="M82 100h40M178 100h40"/><rect class="s" x="12" y="60" width="70" height="80" rx="6"/><path class="n" d="M22 82h50M22 100h50M22 118h50"/><circle cx="30" cy="70" r="3" fill="#17a589"/><text x="47" y="156" text-anchor="middle">srv-lan</text><rect class="s" x="122" y="64" width="56" height="72" rx="4"/><path class="n" d="M122 88h56M122 112h56M150 64v24M136 88v24M164 88v24M150 112v24"/><text x="150" y="156" text-anchor="middle">pare-feu</text><rect class="s" x="218" y="60" width="70" height="80" rx="6"/><path class="n" d="M228 82h50M228 100h50M228 118h50"/><circle cx="236" cy="70" r="3" fill="#C9A45C"/><text x="253" y="156" text-anchor="middle">srv-dmz</text><path class="s" d="M118 38c-18 0-22-18-8-22 2-14 24-16 30-4 14-2 26 12 14 22 14 4 10 4-4 4z" transform="translate(0 4)"/><path class="flow" d="M150 40v22" style="stroke-dasharray:3 5"/></svg></div>
+<div><h3>Infrastructure MédiSud</h3><p class="m">TP d’administration système</p><p>Deux serveurs Ubuntu sous VMware : <b>srv-lan</b> (groupes, droits, partages Samba) et <b>srv-dmz</b> (nginx). SSH par clé ed25519, mot de passe et root désactivés, instantanés et disque de sauvegarde dédié.</p><ul class="tags"><li>Ubuntu Server</li><li>SSH</li><li>Samba</li><li>nginx</li><li>VMware</li></ul></div></article>
+
+<article class="card proj"><div class="pic"><svg class="art" viewBox="0 0 300 170" role="img" aria-label="Un fichier CSV passe dans un moteur à engrenage et alimente Microsoft 365"><path class="flow" d="M82 85h42M176 85h42"/><path class="s" d="M20 45h44l14 14v68H20z"/><path class="n" d="M30 82h38M30 98h38M30 114h38"/><text x="49" y="72" text-anchor="middle">CSV</text><circle class="s" cx="150" cy="85" r="30"/><circle cx="150" cy="85" r="10" fill="#C9A45C"/><path class="n" d="M150 47v10M150 113v10M112 85h10M178 85h10M123 58l7 7M170 105l7 7M177 58l-7 7M130 105l-7 7"/><text x="150" y="146" text-anchor="middle">moteur</text><g><rect x="226" y="52" width="26" height="26" rx="3" fill="#e08e8e"/><rect x="256" y="52" width="26" height="26" rx="3" fill="#7fb872"/><rect x="226" y="82" width="26" height="26" rx="3" fill="#6ea6dc"/><rect x="256" y="82" width="26" height="26" rx="3" fill="#d9b94a"/></g><text x="254" y="128" text-anchor="middle">Microsoft 365</text></svg></div>
+<div><h3>Cycle de vie des comptes</h3><p class="m">Projet de groupe, Clinique de l’IT</p><p>Outil qui traite les arrivées et départs et produit des CSV pour l’import en masse dans Microsoft 365. Je développe le moteur, mes coéquipiers écrivent règles, jeux de données et tests.</p><ul class="tags"><li>PowerShell</li><li>Microsoft Graph</li><li>Git</li></ul></div></article>
+</section>
+
+<section class="view" id="v-cv">
+<h2>CV</h2>
+<p class="lead">Stage en informatique à partir du 1er juin 2027 : développement, systèmes et réseaux, cloud, data ou cybersécurité.</p>
+<div class="card"><h3>Profil</h3><p>Étudiant en Bachelor Sciences Numériques (data, cloud, IA, cybersécurité et réseaux). J’ai conçu et déployé en production SKPharma, une application web métier, et j’administre des serveurs Linux virtualisés. Autonome, rigoureux et force de proposition.</p></div>
+<div class="card"><h3>Stage en pharmacie, développeur web</h3><p class="m">Juin à juillet 2026, 2 mois</p><p>SKPharma, du besoin à la production : analyse d’ordonnances par IA, posologies, entretiens pharmaceutiques. API externe protégée par un proxy serverless, authentification Supabase (SQL), déploiement sur Vercel, évolutions selon les retours des pharmaciens.</p></div>
+<div class="card"><h3>Formation</h3><p><b>Bachelor Sciences Numériques</b>, école ccclx, en cours (2026).<br><b>Baccalauréat Scientifique</b>, Lycée Prytanée Militaire, 2025.</p></div>
+<div class="card"><h3>Langues et qualités</h3><p>Français langue maternelle, anglais intermédiaire. Rigueur, autonomie, curiosité (Java, Angular, Oracle) et esprit d’équipe forgé au football en club.</p></div>
+<div class="btns"><a class="btn fill" href="mailto:seckmohamedelbachir7@gmail.com?subject=Demande%20de%20CV">Demander le CV en PDF</a></div>
+</section>
+
+<section class="view" id="v-contact">
+<h2>Contact</h2>
+<p class="lead">Vous avez un stage à proposer dans l’informatique ? Écrivez-moi.</p>
+<div class="btns"><a class="btn fill" href="mailto:seckmohamedelbachir7@gmail.com">seckmohamedelbachir7@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/mohamed-seck-8528183a2" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="#cv">Voir mon CV</a></div>
+</section>
+
+</main>
+<footer>© Mohamed Seck</footer>
+<script>
+(function(){
+var names={accueil:'#C9A45C',apropos:'#e8956f',competences:'#7fb872',parcours:'#6ea6dc',projets:'#d9b94a',cv:'#e08e8e',contact:'#a98ccb'};
+function show(){
+var h=(location.hash||'#accueil').slice(1);if(!names[h])h='accueil';
+document.querySelectorAll('.view').forEach(function(v){v.classList.toggle('on',v.id==='v-'+h)});
+document.querySelectorAll('nav a.l').forEach(function(a){if(a.getAttribute('href')==='#'+h)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+document.documentElement.style.setProperty('--acc',names[h]);window.scrollTo(0,0);
+}
+var L=['Web','Cloud','IA','Systèmes','Réseaux','Sécurité'],V=[.85,.7,.65,.7,.5,.55],cx=170,cy=160,R=105,o='';
+function P(i,k){var a=-Math.PI/2+i*2*Math.PI/6;return[(cx+Math.cos(a)*R*k).toFixed(1),(cy+Math.sin(a)*R*k).toFixed(1)]}
+[.33,.66,1].forEach(function(k){o+='<polygon points="'+L.map(function(_,i){return P(i,k).join(',')}).join(' ')+'" fill="none" stroke="var(--line)" stroke-width="1.5"/>'});
+L.forEach(function(t,i){var e=P(i,1),l=P(i,1.2);o+='<path d="M'+cx+' '+cy+'L'+e.join(' ')+'" stroke="var(--line)"/><text x="'+l[0]+'" y="'+(+l[1]+4)+'" text-anchor="middle">'+t+'</text>'});
+o+='<polygon points="'+V.map(function(v,i){return P(i,v).join(',')}).join(' ')+'" fill="#17a589" fill-opacity=".3" stroke="#17a589" stroke-width="3" stroke-linejoin="round"/>';
+V.forEach(function(v,i){var p=P(i,v);o+='<circle cx="'+p[0]+'" cy="'+p[1]+'" r="5" fill="#C9A45C" stroke="var(--ink)" stroke-width="1.5"/>'});
+document.getElementById('radar').innerHTML=o;
+window.addEventListener('hashchange',show);show();
+})();
+</script>
+</body>
+</html>
